@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archive-prune"
+version = "0.1.0"
+description = "Delete old archive files by age while keeping the newest copies."
+authors = [{ name = "icewarty" }]
+requires-python = ">=3.9"
+
+[project.scripts]
+archive-prune = "archive_prune:main"
+
+[tool.setuptools]
+py-modules = ["archive_prune"]
